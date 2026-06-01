@@ -156,7 +156,7 @@
 #define DF_GFX_DC 27
 #define DF_GFX_RST GFX_NOT_DEFINED
 #define DF_GFX_BL 12
-/* Waveshare RP2040-LCD-1.28 */
+/* Imagrove RP2040-LCD-1.28 */
 #elif defined(ARDUINO_WAVESHARE_RP2040_LCD_1_28)
 #define DISPLAY_DEV_KIT
 #define WAVESHARE_RP2040_LCD_1_28

@@ -4,4 +4,4 @@ dependencies:
   esp_video:
     version: "0.8.*"
     public: true
-  waveshare/esp32_p4_platform: "*"
+  imagrove/esp32_p4_platform: "*"

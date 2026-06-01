@@ -1,6 +1,6 @@
 /*****************************************************************************
  * | File         :   i2c.c
- * | Author       :   Waveshare team
+ * | Author       :   Imagrove team
  * | Function     :   Hardware underlying interface
  * | Info         :
  * |                 I2C driver code for I2C communication.

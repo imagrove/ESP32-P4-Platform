@@ -1,7 +1,7 @@
 # Examples
 
 This directory contains both ESP-IDF projects and Arduino sketches for the
-Waveshare ESP32-P4 platform boards.
+Imagrove ESP32-P4 platform boards.
 
 ## ESP-IDF
 
